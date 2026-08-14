@@ -1,0 +1,8 @@
+{
+  "source_id": "SRC_OTH_002",
+  "title": "CAMS Allsky Star Field & Cloud Drift",
+  "claimed_object": "Cloud / Star Field",
+  "source_url": "https://cams.seti.org/data/sample_clouds.mp4",
+  "verification_status": "INSUFFICIENT_DATA",
+  "evidence": "INSUFFICIENT DATA FOR ORBITAL VERIFICATION: Observation 'OBS_001' has uncalibrated/missing metadata fields: date, start_time_utc, end_time_utc, observer_latitude, observer_longitude. Precision UTC timestamps and observer GPS coordinates are required to run SGP4 catalog correlation."
+}

@@ -1,0 +1,8 @@
+{
+  "source_id": "SRC_OTH_001",
+  "title": "CAMS Meteor & Aircraft Pass Clip 01",
+  "claimed_object": "Commercial Aircraft",
+  "source_url": "https://cams.seti.org/data/sample_aircraft.mp4",
+  "verification_status": "INSUFFICIENT_DATA",
+  "evidence": "INSUFFICIENT DATA FOR ORBITAL VERIFICATION: Observation 'OBS_001' has uncalibrated/missing metadata fields: date, start_time_utc, end_time_utc, observer_latitude, observer_longitude. Precision UTC timestamps and observer GPS coordinates are required to run SGP4 catalog correlation."
+}

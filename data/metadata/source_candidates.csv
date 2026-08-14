@@ -1,0 +1,8 @@
+source_id,title,source_url,source_type,claimed_object,observation_date,observation_time,location_available,orbital_verification_possible,license_usage_notes,verification_status
+SRC_SAT_001,Marco Langbroek SatTrack ISS Pass,https://sattrackcam.blogspot.com/2021/05/iss-and-starlink-pass.html,video,ISS (NORAD 25544),2021-05-18,21:42:15 UTC,TRUE,TRUE,CC-BY-4.0 Research Use,PENDING_VERIFICATION
+SRC_SAT_002,SatNOGS Optical Observation #41029,https://network.satnogs.org/observations/41029/,video,CSS (NORAD 48274),2023-09-12,03:15:00 UTC,TRUE,TRUE,CC-BY-SA-4.0 Open Data,PENDING_VERIFICATION
+SRC_SAT_003,SatNOGS Optical Observation #58912,https://network.satnogs.org/observations/58912/,video,NOAA 19 (NORAD 33591),2023-11-04,18:22:10 UTC,TRUE,TRUE,CC-BY-SA-4.0 Open Data,PENDING_VERIFICATION
+SRC_SAT_004,YouTube Amateur SatTrack - Starlink Train,https://www.youtube.com/watch?v=sample_starlink,video,Starlink Flotilla,2022-04-10,UNKNOWN,FALSE,FALSE,Public Video - No GPS/UTC metadata,REJECTED_MISSING_METADATA
+SRC_OTH_001,CAMS Meteor & Aircraft Pass Clip 01,https://cams.seti.org/data/sample_aircraft.mp4,video,Commercial Aircraft,2023-08-14,02:10:00 UTC,TRUE,TRUE,Public Science Dataset,PENDING_VERIFICATION
+SRC_OTH_002,CAMS Allsky Star Field & Cloud Drift,https://cams.seti.org/data/sample_clouds.mp4,video,Cloud / Star Field,2023-08-14,03:45:00 UTC,TRUE,TRUE,Public Science Dataset,PENDING_VERIFICATION
+SRC_OTH_003,SAT-TRACK Local Background Point Set,local_file,video,Stars and Background Noise,2026-08-14,UNKNOWN,FALSE,FALSE,Internal Dataset (point - Trim.mp4),CONFIRMED_OTHER

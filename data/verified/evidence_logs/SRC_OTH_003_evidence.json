@@ -1,0 +1,7 @@
+{
+  "source_id": "SRC_OTH_003",
+  "title": "SAT-TRACK Local Background Point Set",
+  "claimed_object": "Stars and Background Noise",
+  "verification_status": "CONFIRMED_OTHER",
+  "evidence": "Internal non-satellite optical background dataset (point - Trim.mp4). 1,923 star/noise detection points verified as non-satellite background."
+}

@@ -1,0 +1,2 @@
+observation_id,video_id,date,start_time_utc,end_time_utc,observer_latitude,observer_longitude,observer_altitude,camera_fov,camera_direction,camera_elevation,notes
+OBS_001,point___Trim,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,Original test video - uncalibrated metadata

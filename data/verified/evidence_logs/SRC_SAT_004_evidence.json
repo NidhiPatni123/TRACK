@@ -1,0 +1,8 @@
+{
+  "source_id": "SRC_SAT_004",
+  "title": "YouTube Amateur SatTrack - Starlink Train",
+  "claimed_object": "Starlink Flotilla",
+  "source_url": "https://www.youtube.com/watch?v=sample_starlink",
+  "verification_status": "REJECTED",
+  "reason": "Rejected due to missing precision UTC timestamps and observer GPS coordinates required for SGP4 catalog correlation."
+}

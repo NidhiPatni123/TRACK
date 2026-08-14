@@ -1,0 +1,11 @@
+# SAT-TRACK-AI — YOLO Dataset Configuration
+# Class 0: moving_object (T003 candidate — NOT confirmed satellite)
+
+path: C:/Users/LENOVO/Desktop/track/data/dataset
+train: train/images
+val:   val/images
+test:  test/images
+
+nc: 1
+names:
+  0: moving_object

@@ -1,0 +1,7 @@
+source_id,title,object,status,evidence_path
+SRC_SAT_001,Marco Langbroek SatTrack ISS Pass,ISS (NORAD 25544),INSUFFICIENT_DATA,data\verified\evidence_logs\SRC_SAT_001_evidence.json
+SRC_SAT_002,SatNOGS Optical Observation #41029,CSS (NORAD 48274),INSUFFICIENT_DATA,data\verified\evidence_logs\SRC_SAT_002_evidence.json
+SRC_SAT_003,SatNOGS Optical Observation #58912,NOAA 19 (NORAD 33591),INSUFFICIENT_DATA,data\verified\evidence_logs\SRC_SAT_003_evidence.json
+SRC_OTH_001,CAMS Meteor & Aircraft Pass Clip 01,Commercial Aircraft,INSUFFICIENT_DATA,data\verified\evidence_logs\SRC_OTH_001_evidence.json
+SRC_OTH_002,CAMS Allsky Star Field & Cloud Drift,Cloud / Star Field,INSUFFICIENT_DATA,data\verified\evidence_logs\SRC_OTH_002_evidence.json
+SRC_OTH_003,SAT-TRACK Local Background Point Set,Stars and Background Noise,CONFIRMED_OTHER,data\verified\evidence_logs\SRC_OTH_003_evidence.json

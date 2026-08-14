@@ -1,0 +1,9 @@
+# Final Satellite vs Other YOLO Dataset Configuration
+path: ../data/final_dataset
+train: images/train
+val: images/val
+test: images/val  # fallback to val if test is empty
+
+names:
+  0: satellite
+  1: other

@@ -1,0 +1,8 @@
+{
+  "source_id": "SRC_SAT_003",
+  "title": "SatNOGS Optical Observation #58912",
+  "claimed_object": "NOAA 19 (NORAD 33591)",
+  "source_url": "https://network.satnogs.org/observations/58912/",
+  "verification_status": "INSUFFICIENT_DATA",
+  "evidence": "INSUFFICIENT DATA FOR ORBITAL VERIFICATION: Observation 'OBS_001' has uncalibrated/missing metadata fields: date, start_time_utc, end_time_utc, observer_latitude, observer_longitude. Precision UTC timestamps and observer GPS coordinates are required to run SGP4 catalog correlation."
+}

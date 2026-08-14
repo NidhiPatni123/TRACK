@@ -1,0 +1,10 @@
+# Satellite vs Other Dataset Configuration
+path: ../data/satellite_dataset  # dataset root dir
+train: images/train              # train images (relative to path)
+val: images/val                  # val images (relative to path)
+test: images/test                # test images (relative to path)
+
+# Classes
+names:
+  0: satellite
+  1: other

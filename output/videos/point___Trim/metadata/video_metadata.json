@@ -1,0 +1,21 @@
+{
+  "video_id": "point___Trim",
+  "filename": "point - Trim.mp4",
+  "resolution": [
+    914,
+    658
+  ],
+  "fps": 30.027729488681455,
+  "total_frames": 953,
+  "duration_seconds": 31.74,
+  "estimated_drift": {
+    "vx": -4.0,
+    "vy": 0.0
+  },
+  "candidate_count": 516,
+  "rank_counts": {
+    "STRONG": 17,
+    "MEDIUM": 334,
+    "WEAK": 165
+  }
+}
